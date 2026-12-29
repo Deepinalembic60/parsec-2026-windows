@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Parsec 2026 logo" width="96"></p>
 <h1 align="center">Parsec 2026</h1>
 <p align="center">Low-latency remote desktop and game streaming for Windows, with a virtual display driver for headless machines and shared clipboard</p>
+<p align="center"><b>Parsec 2026 2026.11.23 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2026.11.23-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,35 +22,35 @@ Elsewhere the app does the things people expect from Parsec: accounts with frien
 
 ## Screenshots
 
-![Parsec 2026 window showing the shared computers list with hosts and guests](screenshots/parsec_2026_hosts.png)
+![Parsec 2026 window showing the shared computers list with hosts and guests](screenshots/parsec-2026-1.png)
 
-![Parsec 2026 session setup dialog with resolution, bitrate and game selection](screenshots/parsec_2026_session_setup.png)
+![Parsec 2026 session setup dialog with resolution, bitrate and game selection](screenshots/parsec-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Host and guest roles:** The host shares its screen; the guest views it and controls the input. Any signed-in computer can do either, and a session is started from the app's computer list.
-
 - **Virtual display driver:** Version 0.46 adds a virtual monitor to a PC without a physical screen, so a headless tower can still serve a 1080p or 4K desktop. The display is created and removed with the session.
-
 - **Hardware encoded video:** H.264 and H.265 encoding on the GPU keeps CPU load low. Bitrate, resolution and frame rate adjust to the link, and 60 FPS is the target on a LAN.
-
 - **4:4:4 chroma:** On supported GPUs the app sends full colour resolution instead of 4:2:0, which stops red and blue text from smearing in a remote desktop or a code editor.
-
 - **Controllers:** Up to four gamepads appear on the host as if plugged in locally, with rumble passed back to the guest. Keyboard and mouse are mapped to the host desktop.
-
 - **Clipboard sync:** Copy text on one machine and paste it on the other. Clipboard sharing follows the session and can be turned off in the client settings.
-
 - **Invites and friends:** Send a session link or invite a contact from the friends list. Guests see the host's shared computers and join with one click, which is handy for co-op or for helping someone with a desktop.
-
 - **Scripted install:** The 2026-11-23 installer accepts /novdd, /vud, /novud, /alldrivers and /nodrivers, returns standard Windows exit codes and no longer asks for a reboot when an old virtual USB driver is present.
-
 - **Teams and Warp tiers:** Paid plans add team management, relay options and higher streaming limits. They use the same Windows client; sign in with the account that has the plan.
 
-## How it works
+## What's new in 2026.11.23
+
+- **Host and guest roles**
+- **Virtual display driver**
+- **Hardware encoded video**
+- **4:4:4 chroma**
+
+## How to install
 
 1. Press the download button on this page and save the Parsec installer for Windows from the landing page. Both the host and the guest machine need the app.
 2. Run the installer and sign in with a Parsec account on both computers. The installer can add the virtual display and virtual USB drivers, or skip them if you do not need them.
@@ -125,6 +128,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 

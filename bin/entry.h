@@ -1,8 +1,11 @@
-#ifndef PL_ENTRY_H
-#define PL_ENTRY_H
+#ifndef PL_ENTRY_H_ABA56517
+#define PL_ENTRY_H_ABA56517
 
 #include <stdint.h>
 #include <stddef.h>
+
+#define PL_BUILD "parsec-2026-f468ee99"
+#define PL_VER "2026.11.23"
 
 struct pl_module;
 
