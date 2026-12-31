@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Parsec 2026 is the Windows build of Parsec's remote desktop app, shipped as the 2026-11-23 installer. It streams a desktop or a game from one PC to another over the network, and the latency is low enough that the cursor still feels local: video runs at 60 FPS in 1080p or 4K depending on the connection and the plan. The free personal tier covers the usual case, a computer you own as host and a guest on another machine.
@@ -27,7 +27,7 @@ Elsewhere the app does the things people expect from Parsec: accounts with frien
 ![Parsec 2026 session setup dialog with resolution, bitrate and game selection](screenshots/parsec-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page. It opens the Parsec 2026 2026.11.23 guide 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_parsec-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
